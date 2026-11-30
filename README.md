@@ -1,6 +1,6 @@
 # Giannis Intzirtzis: portfolio
 
-**Live at [intzirtzis.xyz](https://intzirtzis.xyz)**
+**Live at [intzirtzis.com](https://intzirtzis.com)**
 
 My personal portfolio. I'm a computer engineering student at the International Hellenic University, open to internships and jobs in software, AI, hardware and cybersecurity.
 
@@ -62,11 +62,11 @@ The current turns vertical. A flick moves one card, a fast flick up to three, an
   - HTTPS only
   - self-hosted fonts, so the site loads nothing from third parties
   - no cookies, analytics or tracking
-- **Hosting:** a Plesk server, shared with Study Quest, which lives at [/study](https://intzirtzis.xyz/study/).
+- **Hosting:** a Plesk server, shared with Study Quest, which lives at [/study](https://intzirtzis.com/study/).
 
 ## Contact
 
-- Through the [Contact page](https://intzirtzis.xyz/#contact)
+- Through the [Contact page](https://intzirtzis.com/#contact)
 - [LinkedIn](https://www.linkedin.com/in/giannis-intzirtzis/)
 
 ---
