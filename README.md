@@ -71,4 +71,4 @@ The current turns vertical. A flick moves one card, a fast flick up to three, an
 
 ---
 
-© 2026 Giannis Intzirtzis. All rights reserved. The design, code and text of the site are mine. The Minecraft server pictures come from those communities' own websites. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft.
+© 2026 Giannis Intzirtzis. All rights reserved. The design, code and text of the site are mine. The Minecraft server pictures come from those communities' own websites. Not an official Minecraft product. Not approved by or associated with Mojang or Microsoft. No copying or reuse without written permission: see [LICENSE](LICENSE).
